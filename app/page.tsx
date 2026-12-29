@@ -267,6 +267,9 @@ export default function Page() {
           <a href="/brands" onClick={() => setMenuOpen(false)}>
             Brands
           </a>
+          <a href="/rice" onClick={() => setMenuOpen(false)}>
+            Rice varieties
+          </a>
           <a href="/build-order" onClick={() => setMenuOpen(false)}>
             Build order
           </a>

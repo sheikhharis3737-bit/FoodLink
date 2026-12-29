@@ -81,7 +81,7 @@ export default function BrandsPage() {
           <a href="/#how-it-works" onClick={() => setMenuOpen(false)}>
             How it works
           </a>
-          <a href="tel:03088458884">Call us</a>
+          <a href="tel:03084844664">Call us</a>
         </nav>
         <button
           className="menu-button"
@@ -109,7 +109,7 @@ export default function BrandsPage() {
             </a>
             <a
               className="button button-quiet"
-              href="https://wa.me/923088458884"
+              href="https://wa.me/923084844664"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -188,7 +188,7 @@ export default function BrandsPage() {
             </p>
             <a
               className="button button-primary"
-              href="https://wa.me/923088458884"
+              href="https://wa.me/923084844664"
               target="_blank"
               rel="noopener noreferrer"
             >
