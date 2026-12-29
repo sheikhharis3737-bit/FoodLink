@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const item = varieties.find((entry) => entry.slug === slug);
   if (!item) return {};
   return {
-    title: `${item.name} Wholesale Supplier in Lahore`,
-    description: `Enquire about ${item.name} wholesale rates in Lahore, Pakistan. Food Link supplies rice and grocery essentials from Akbari Mandi. Contact us for current availability and bulk quotations.`,
+    title: `${item.short} Rice Wholesale Lahore`,
+    description: `Enquire about ${item.name} wholesale rates in Lahore. Contact Food Link, Akbari Mandi, for bulk supply details and current availability.`,
     alternates: { canonical: `/rice/${item.slug}` },
     openGraph: {
       title: `${item.name} Wholesale | Food Link Lahore`,
@@ -78,6 +78,23 @@ export default async function RiceVarietyPage({ params }: { params: Promise<{ sl
           <article className="feature-card"><h3>Wholesale details</h3><p>Ask us to confirm the current lot, rice grade, packing size, quantity, availability and market rate before placing an order.</p></article>
           <article className="feature-card"><h3>Food Link, Akbari Mandi</h3><p>Visit or contact our family wholesale grocery business at H#1400, Gur Mandi, Akbari Mandi, near Delhi Gate, Lahore.</p></article>
         </div>
+        <section className="process" aria-labelledby="rice-order-checklist">
+          <div>
+            <span className="process-icon">01</span>
+            <strong id="rice-order-checklist">Confirm the rice variety</strong>
+            <p>Share the exact variety name so the team can quote the right product.</p>
+          </div>
+          <div>
+            <span className="process-icon">02</span>
+            <strong>Discuss the lot and packing</strong>
+            <p>Ask about the current grade, polish where relevant, available pack size and quantity.</p>
+          </div>
+          <div>
+            <span className="process-icon">03</span>
+            <strong>Confirm rate and delivery</strong>
+            <p>Request the latest wholesale rate and confirm delivery arrangements for your location before ordering.</p>
+          </div>
+        </section>
         <div className="mini-cta">
           <div><p className="eyebrow"><span /> Need bulk supply?</p><h3>Request today's wholesale rate for {item.short}.</h3></div>
           <a className="button button-primary" href={`https://wa.me/923084844664?text=${encodeURIComponent(`Please share today's wholesale rate and availability for ${item.name}.`)}`} target="_blank" rel="noopener noreferrer">WhatsApp Food Link</a>

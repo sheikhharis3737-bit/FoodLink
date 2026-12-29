@@ -4,7 +4,7 @@ import "./globals.css";
 const siteUrl = "https://www.foodlink.store";
 const businessName = "Food Link";
 const businessDescription =
-  "Food Link is a family-owned wholesale rice and grocery business based in Akbari Mandi, Lahore, Pakistan. Explore basmati rice varieties and everyday grocery essentials.";
+  "Buy wholesale basmati rice and groceries from Food Link, Akbari Mandi, Lahore. Enquire about bulk supply and current rates.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
