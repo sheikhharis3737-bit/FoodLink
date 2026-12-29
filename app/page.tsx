@@ -45,7 +45,7 @@ type Order = {
 
 const ITEMS_KEY = "foodlink-items";
 const ORDERS_KEY = "foodlink-orders";
-const PHONE = "0308-8458885";
+const PHONE = "0308-4844664";
 const seedItems: Item[] = [
   {
     id: "basmati",
@@ -229,7 +229,7 @@ export default function Page() {
       .join("\n");
     const message = `Food Link Order ${order.id}\n\nName: ${order.customer.name}\nPhone: ${order.customer.phone}\nAddress: ${order.customer.address}\n${order.customer.notes ? `Notes: ${order.customer.notes}\n` : ""}\n${orderSummary}\n\nGrand Total: ${money(order.grandTotal)}`;
     window.open(
-      `https://wa.me/923088458884?text=${encodeURIComponent(message)}`,
+      `https://wa.me/923084844664?text=${encodeURIComponent(message)}`,
       "_blank",
       "noopener,noreferrer",
     );
@@ -273,7 +273,7 @@ export default function Page() {
           <a href="/#how-it-works" onClick={() => setMenuOpen(false)}>
             How it works
           </a>
-          <a href="tel:03088458884">Call us</a>
+          <a href="tel:03084844664">Call us</a>
         </nav>
         <button
           className="menu-button"
@@ -288,9 +288,9 @@ export default function Page() {
       <section className="customer-proof" id="customers">
         <div className="proof-copy">
           <p className="eyebrow">
-            <span /> Trusted by businesses and households
+            <span /> Family wholesale experience in Lahore
           </p>
-          <h2>5000+ Satisfied Customers All Over Pakistan</h2>
+          <h2>A Family Wholesale Business in Lahore</h2>
           <p>
             From Lahore retailers to restaurants, hostels, and family kitchens,
             Food Link helps customers buy quality rice and groceries at smarter
@@ -299,16 +299,16 @@ export default function Page() {
         </div>
         <div className="proof-stats" aria-label="Customer proof stats">
           <div>
-            <strong>5000+</strong>
-            <span>Happy buyers</span>
+            <strong>Rice</strong>
+            <span>Wholesale varieties</span>
           </div>
           <div>
-            <strong>25+</strong>
-            <span>Core products</span>
+            <strong>Grocery</strong>
+            <span>Everyday essentials</span>
           </div>
           <div>
-            <strong>24/7</strong>
-            <span>WhatsApp support</span>
+            <strong>Lahore</strong>
+            <span>Local business</span>
           </div>
         </div>
       </section>
@@ -316,12 +316,12 @@ export default function Page() {
       <section className="hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow">
-            <span /> Serving Lahore since day one
+            <span /> Based in Akbari Mandi, Lahore
           </p>
           <h1>
-            Pakistan's No.1.
+            Wholesale Rice & Grocery
             <br />
-            <em>Wholesale Online Grocery Store.</em>
+            <em>From Akbari Mandi, Lahore.</em>
           </h1>
           <p className="hero-text">
             Trusted by retailers, restaurants, hostels, and families across
@@ -332,7 +332,7 @@ export default function Page() {
             <a className="button button-primary" href="/build-order">
               Build your order <ArrowRight size={18} />
             </a>
-            <a className="button button-quiet" href="tel:03088458884">
+            <a className="button button-quiet" href="tel:03084844664">
               <Phone size={17} /> Call now
             </a>
           </div>
@@ -374,7 +374,7 @@ export default function Page() {
             </ul>
             <a
               className="button button-primary full-width whatsapp-button"
-              href="https://wa.me/923088458884"
+              href="https://wa.me/923084844664"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -386,15 +386,15 @@ export default function Page() {
 
       <section className="stats-strip" aria-label="Company highlights">
         <div>
-          <strong>5000+</strong>
-          <span>Wholesale orders fulfilled</span>
+          <strong>Family</strong>
+          <span>Wholesale business</span>
         </div>
         <div>
           <strong>Daily</strong>
           <span>Fresh stock updates</span>
         </div>
         <div>
-          <strong>Same-day</strong>
+          <strong>Local</strong>
           <span>Lahore dispatch support</span>
         </div>
       </section>
