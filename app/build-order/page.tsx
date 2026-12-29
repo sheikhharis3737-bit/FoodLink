@@ -151,7 +151,7 @@ export default function BuildOrderPage() {
     const message = `Food Link Order ${order.id}\n\nName: ${order.customer.name}\nPhone: ${order.customer.phone}\nAddress: ${order.customer.address}\n${order.customer.notes ? `Notes: ${order.customer.notes}\n` : ""}\n${orderSummary}\n\nGrand Total: ${money(order.grandTotal)}`;
 
     window.open(
-      `https://wa.me/923088458884?text=${encodeURIComponent(message)}`,
+      `https://wa.me/923084844664?text=${encodeURIComponent(message)}`,
       "_blank",
       "noopener,noreferrer",
     );
@@ -185,7 +185,7 @@ export default function BuildOrderPage() {
           <a href="/brands" onClick={() => setMenuOpen(false)}>Brands</a>
           <a href="/build-order" onClick={() => setMenuOpen(false)}>Build order</a>
           <a href="/#how-it-works" onClick={() => setMenuOpen(false)}>How it works</a>
-          <a href="tel:03088458884">Call us</a>
+          <a href="tel:03084844664">Call us</a>
         </nav>
         <button className="menu-button" onClick={() => setMenuOpen((open) => !open)} aria-label="Toggle menu" aria-expanded={menuOpen}>
           {menuOpen ? <X /> : <Menu />}
