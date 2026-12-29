@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Wholesale Basmati Rice Varieties in Lahore, Pakistan",
-  description: "Explore Food Link's wholesale rice selection in Akbari Mandi, Lahore: 1121 Kainat Double Steam, Super Kernal, Super Kernal Polish, Super Basmati and Adhwar. Enquire for current rates.",
+  title: "Wholesale Basmati Rice Varieties in Lahore",
+  description: "Explore five wholesale basmati rice varieties from Food Link in Akbari Mandi, Lahore. Ask for current rates and bulk supply details.",
   alternates: { canonical: "/rice" },
   openGraph: {
     title: "Wholesale Rice Varieties | Food Link Lahore",
