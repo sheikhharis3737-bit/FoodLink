@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const item = varieties.find((entry) => entry.slug === slug);
   if (!item) return {};
   return {
-    title: `${item.name} Wholesale Supplier in Lahore`,
-    description: `Enquire about ${item.name} wholesale rates in Lahore, Pakistan. Food Link supplies rice and grocery essentials from Akbari Mandi. Contact us for current availability and bulk quotations.`,
+    title: `${item.short} Rice Wholesale in Lahore`,
+    description: `Enquire about ${item.name} wholesale rates in Lahore. Contact Food Link, Akbari Mandi, for bulk supply details and current availability.`,
     alternates: { canonical: `/rice/${item.slug}` },
     openGraph: {
       title: `${item.name} Wholesale | Food Link Lahore`,
